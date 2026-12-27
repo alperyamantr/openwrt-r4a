@@ -9,7 +9,7 @@
 | Parametre    | Değer                                       |
 | ------------ | -------------------------------------------- |
 | Model        | Xiaomi Mi Router 4A Gigabit (R4A)            |
-| Target       | ramips/mt7621 (v25.12.6)                     |
+| Target       | ramips/mt7621 (v25.12.7)                     |
 | CPU          | MediaTek MT7621A, Dual-Core 880 MHz (4 VPE)  |
 | RAM          | 128 MB DDR3                                  |
 | Flash        | 16 MB SPI NOR                                |

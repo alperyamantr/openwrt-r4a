@@ -6,7 +6,8 @@ Xiaomi Mi Router 4A Gigabit Edition (Model: R4A) için yüksek performanslı, d�
 - **SoC:** MediaTek MT7621A (Dual-Core 880MHz, 4 Donanımsal VPE Thread)
 - **RAM:** 128MB DDR3
 - **Flash:** 16MB SPI NOR
-- **Target:** ramips/mt7621 (OpenWrt v25.12.6)
+- **Target:** 
+ramips/mt7621 (OpenWrt v25.12.7)
 - **Ağ Arayüzü:** 1x Gigabit WAN (DSA wan), 2x Gigabit LAN (lan1, lan2)
 - **Kablosuz Ağ:** Dual-Band Wi-Fi (2.4GHz b/g/n + 5GHz a/n/ac)
 

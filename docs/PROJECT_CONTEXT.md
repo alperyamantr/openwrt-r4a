@@ -7,7 +7,7 @@
 - **Flash:** 16MB SPI NOR
 - **Ağ:** 1x WAN (DSA wan), 2x LAN (lan1, lan2 köprüsü br-lan)
 - **Kablosuz Ağ:** MT7603 (2.4GHz) + MT7612 (5GHz AC)
-- **OpenWrt Hedefi:** ramips/mt7621 (v25.12.6)
+- **OpenWrt Hedefi:** ramips/mt7621 (v25.12.7)
 
 ## Çekirdek ve Ağ Mimarisi
 1. **Packet Steering (RPS/RFS):**
