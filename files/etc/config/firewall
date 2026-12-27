@@ -36,14 +36,6 @@ config rule
 	option family 'ipv4'
 
 config rule
-	option name 'Allow-Ping'
-	option src 'wan'
-	option proto 'icmp'
-	option icmp_type 'echo-request'
-	option family 'ipv4'
-	option target 'ACCEPT'
-
-config rule
 	option name 'Allow-IGMP'
 	option src 'wan'
 	option proto 'igmp'
@@ -106,26 +98,12 @@ config rule
 	option target 'ACCEPT'
 
 config rule
-	option name 'Allow-IPSec-ESP'
-	option src 'wan'
-	option dest 'lan'
-	option proto 'esp'
-	option target 'ACCEPT'
-
-config rule
-	option name 'Allow-ISAKMP'
-	option src 'wan'
-	option dest 'lan'
-	option dest_port '500'
-	option proto 'udp'
-	option target 'ACCEPT'
-
-config rule
 	option name 'Block-Other-DNS'
 	option src 'lan'
 	option dest 'wan'
 	option proto 'tcp udp'
-	option dest_port '53'
+	list dest_port '53'
+	list dest_port '853'
 	option target 'REJECT'
 
 config redirect
@@ -135,8 +113,6 @@ config redirect
 	option src_dport '53'
 	option dest_port '53'
 	option target 'DNAT'
-
-
 
 config rule
 	option name 'Block-Public-DoH-IPs'
@@ -153,3 +129,4 @@ config rule
 	list dest_ip '208.67.222.222'
 	list dest_ip '208.67.220.220'
 	option proto 'tcp udp'
+

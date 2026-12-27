@@ -1,10 +1,10 @@
 # =============================================================
-# Zapret DPI Bypass — IP İstisna Listesi
-# Bu listedeki IP/CIDR blokları NFQUEUE'ya girmez, doğrudan iletilir.
-# UYARI: Buraya ASLA alan adı (domain) yazmayın; sadece IPv4/IPv6 CIDR yazın.
+# Zapret DPI Bypass - IP Istisna Listesi
+# Bu listedeki IP/CIDR bloklari NFQUEUE'ya girmez, dogrudan iletilir.
+# UYARI: Buraya ASLA alan adi (domain) yazmayin; sadece IPv4/IPv6 CIDR yazin.
 # =============================================================
 
-# --- 1. Kablonet & Türksat Yerel IP Blokları ---
+# --- 1. Kablonet & Turksat Yerel IP Bloklari ---
 212.175.0.0/16
 85.111.0.0/16
 93.155.0.0/16
@@ -16,7 +16,7 @@
 81.213.0.0/16
 95.0.0.0/16
 
-# --- 2. Türk Telekom / TT Mobil & Bildirim CDN ---
+# --- 2. Turk Telekom / TT Mobil & Bildirim CDN ---
 212.175.73.0/24
 212.175.9.0/24
 85.111.49.0/24
@@ -27,12 +27,12 @@
 # --- 3. Yerel Servisler & Kargo ---
 31.206.55.115
 
-# --- 4. Steam / CS2 SDR Doğrudan Oyun Bağlantıları ---
+# --- 4. Steam / CS2 SDR Dogrudan Oyun Baglantilari ---
 103.10.124.0/24
 155.133.224.0/19
 162.254.192.0/19
 
-# --- 5. Google APIs & CloudCode (Antigravity IDE Kesintisiz SSE Bağlantısı) ---
+# --- 5. Google APIs & CloudCode (Antigravity IDE Kesintisiz SSE Baglantisi) ---
 172.217.0.0/16
 142.250.0.0/15
 216.58.0.0/19

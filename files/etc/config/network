@@ -6,6 +6,7 @@ config interface 'loopback'
 
 config globals 'globals'
 	option packet_steering '1'
+	option dhcp_default_duid '0004a346302acba54a46aeb08b6cb81fbb98'
 
 config interface 'lan'
 	option device 'br-lan'
@@ -20,8 +21,7 @@ config interface 'wan'
 	option peerdns '0'
 	option ipv6 '0'
 	option mtu '1500'
-	list dns '94.140.14.14'
-	list dns '94.140.15.15'
+	option dns '127.0.0.1'
 	option ipaddr '192.168.0.11'
 	option netmask '255.255.255.0'
 	option gateway '192.168.0.1'
@@ -33,3 +33,4 @@ config device
 	list ports 'lan1'
 	list ports 'lan2'
 	option ipv6 '0'
+

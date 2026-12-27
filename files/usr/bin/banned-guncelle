@@ -130,7 +130,6 @@ address=/telemetry.ubisoft.com/0.0.0.0
 address=/telemetry.battle.net/0.0.0.0
 
 # ===== SAMSUNG / LG / XIAOMI / APPLE IOT TELEMETRI =====
-address=/samsungacr.com/0.0.0.0
 address=/lgtvsdp.com/0.0.0.0
 address=/log.ad.xiaomi.com/0.0.0.0
 address=/tracking.miui.com/0.0.0.0
@@ -176,7 +175,7 @@ fi
 > "$TEMP_FILE"
 
 for page in $(seq 1 $USOM_PAGES); do
-    RESPONSE=$(wget --no-check-certificate -qO - "https://siberguvenlik.gov.tr/api/address/index?page=$page" 2>/dev/null || echo "")
+    RESPONSE=$(wget -T 30 -qO - "https://siberguvenlik.gov.tr/api/address/index?page=$page" 2>/dev/null || echo "")
 
     if [ -n "$RESPONSE" ] && echo "$RESPONSE" | grep -q '"models"'; then
         PAGE_DOMAINS=$(echo "$RESPONSE" | grep -o '"url":"[^"]*"' | \
@@ -186,7 +185,7 @@ for page in $(seq 1 $USOM_PAGES); do
             sed 's/:.*//' | \
             grep -oE '^[a-zA-Z0-9][a-zA-Z0-9.-]*\.[a-zA-Z]{2,}$' | \
             grep -v '^[0-9]\{1,3\}\.[0-9]\{1,3\}\.[0-9]\{1,3\}\.[0-9]\{1,3\}$' | \
-            tr '[:upper:]' '[:lower:]' | sort -u)
+            tr 'A-Z' 'a-z' | sort -u)
 
         if [ -n "$PAGE_DOMAINS" ]; then
             echo "$PAGE_DOMAINS" >> "$TEMP_FILE"
@@ -196,6 +195,7 @@ done
 
 # Benzersiz domainler
 UNIQUE_DOMAINS=$(sort -u "$TEMP_FILE" | grep -v '^$')
+[ "$(echo "$UNIQUE_DOMAINS" | grep -c .)" -lt 100 ] && { logger -t banned "USOM cekilemedi"; exit 1; }
 
 # Dosyayi yaz
 {
