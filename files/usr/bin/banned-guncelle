@@ -10,7 +10,7 @@ logger -t banned "Banned list update started..."
 # Telemetry + statik blok (sabit)
 STATIC_PART='# ============================================================
 #  STATIK ENGELLEMELER (MANUEL) - R4A Gigabit Optimized
-#  AdGuard DNS + Hagezi Light ile cakismayanlar
+#  AdGuard DNS + Hagezi Mini ile cakismayanlar
 # ============================================================
 
 # ===== WINDOWS / MICROSOFT TELEMETRY =====
@@ -34,6 +34,8 @@ address=/ads.msn.com/0.0.0.0
 address=/bingads.microsoft.com/0.0.0.0
 address=/adnxs.com/0.0.0.0
 address=/nav.smartscreen.microsoft.com/0.0.0.0
+address=/ads.microsoft.com/0.0.0.0
+address=/advertise.bingads.microsoft.com/0.0.0.0
 
 # ===== AMD & NVIDIA TELEMETRY =====
 address=/telemetry.amd.com/0.0.0.0
@@ -44,46 +46,72 @@ address=/events.gfe.nvidia.com/0.0.0.0
 address=/crashreport.nvidia.com/0.0.0.0
 
 # ============================================================
-# GOOGLE / YOUTUBE REKLAMLARI
+# GOOGLE / YOUTUBE ADS BLOCKLIST (dnsmasq)
 # ============================================================
 
-# Google Ads
+# Google Ads Core
 address=/adservice.google.com/0.0.0.0
 address=/adservice.google.com.tr/0.0.0.0
 address=/adservices.google.com/0.0.0.0
+address=/googleads.g.doubleclick.net/0.0.0.0
+address=/googleadservices.com/0.0.0.0
 address=/www.googleadservices.com/0.0.0.0
 address=/partner.googleadservices.com/0.0.0.0
+address=/ads.google.com/0.0.0.0
 
 # Google Syndication
+address=/googlesyndication.com/0.0.0.0
+address=/pagead.googlesyndication.com/0.0.0.0
 address=/pagead2.googlesyndication.com/0.0.0.0
 address=/pagead2.googleadservices.com/0.0.0.0
 address=/tpc.googlesyndication.com/0.0.0.0
 address=/syndication.google.com/0.0.0.0
+address=/fundingchoicesmessages.google.com/0.0.0.0
+address=/fundingchoices.google.com/0.0.0.0
 
 # DoubleClick
 address=/doubleclick.net/0.0.0.0
 address=/ad.doubleclick.net/0.0.0.0
+address=/adclick.g.doubleclick.net/0.0.0.0
+address=/cm.g.doubleclick.net/0.0.0.0
+address=/g.doubleclick.net/0.0.0.0
 address=/pagead.l.doubleclick.net/0.0.0.0
 address=/partnerad.l.doubleclick.net/0.0.0.0
 address=/pubads.g.doubleclick.net/0.0.0.0
 address=/securepubads.g.doubleclick.net/0.0.0.0
+address=/static.doubleclick.net/0.0.0.0
 address=/stats.g.doubleclick.net/0.0.0.0
 address=/survey.g.doubleclick.net/0.0.0.0
+address=/googleads4.g.doubleclick.net/0.0.0.0
+address=/pagead46.l.doubleclick.net/0.0.0.0
 
 # YouTube Ads
 address=/ads.youtube.com/0.0.0.0
 address=/ad.youtube.com/0.0.0.0
+address=/s.youtube.com/0.0.0.0
+address=/www.youtube.com/pagead/0.0.0.0
+address=/youtube.com/pagead/0.0.0.0
 
-# CDN Ad Hosts
+# 2mdn CDN
+address=/2mdn.net/0.0.0.0
 address=/s0.2mdn.net/0.0.0.0
 address=/s1.2mdn.net/0.0.0.0
+address=/s2.2mdn.net/0.0.0.0
+address=/s3.2mdn.net/0.0.0.0
+
+# Google Analytics / Tag Manager (reklam tracking için)
+address=/google-analytics.com/0.0.0.0
+address=/www.google-analytics.com/0.0.0.0
+address=/ssl.google-analytics.com/0.0.0.0
+address=/googletagmanager.com/0.0.0.0
+address=/www.googletagmanager.com/0.0.0.0
+address=/googletagservices.com/0.0.0.0
+address=/www.googletagservices.com/0.0.0.0
 
 # ============================================================
 # TELEMETRY / ANALYTICS
 # ============================================================
 
-address=/google-analytics.com/0.0.0.0
-address=/ssl.google-analytics.com/0.0.0.0
 address=/analytics.google.com/0.0.0.0
 address=/app-measurement.com/0.0.0.0
 address=/uma.googleapis.com/0.0.0.0
@@ -129,12 +157,6 @@ address=/telemetry.ea.com/0.0.0.0
 address=/telemetry.ubisoft.com/0.0.0.0
 address=/telemetry.battle.net/0.0.0.0
 
-# ===== SAMSUNG / LG / XIAOMI / APPLE IOT TELEMETRI =====
-address=/lgtvsdp.com/0.0.0.0
-address=/log.ad.xiaomi.com/0.0.0.0
-address=/tracking.miui.com/0.0.0.0
-address=/metrics.apple.com/0.0.0.0
-
 # ===== TURKIYE -- PHISHING / DOLANDIRICILIK =====
 address=/e-devlet-kapisi-yardim.com/0.0.0.0
 address=/hgsdolumu.link/0.0.0.0
@@ -156,11 +178,9 @@ address=/medyanet.com.tr/0.0.0.0
 address=/medyanetads.com/0.0.0.0
 address=/adhood.com/0.0.0.0
 address=/adphorus.com/0.0.0.0
-address=/mgid.com/0.0.0.0
-address=/bilyoner.com/0.0.0.0
-address=/oley.com/0.0.0.0
-address=/mynet.com/0.0.0.0
-address=/eksisozluk.com/0.0.0.0
+address=/address=/pagead46.l.doubleclick.net/0.0.0.0
+address=/googleads4.g.doubleclick.net/0.0.0.0
+address=/fundingchoicesmessages.google.com/0.0.0.0
 
 '
 
