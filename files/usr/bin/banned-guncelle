@@ -280,6 +280,7 @@ UNIQUE_DOMAINS=$(sort -u "$TEMP_FILE" | grep -v '^$')
 # Adet sayisini guncelle
 sed -i "s/#  Adet   : HESAPLANACAK/#  Adet   : $FINAL_COUNT/" "${BANNED_FILE}.tmp"
 
+dnsmasq --test -C "${BANNED_FILE}.tmp" || { rm "${BANNED_FILE}.tmp"; exit 1; }
 mv "${BANNED_FILE}.tmp" "$BANNED_FILE"
 rm -f "$TEMP_FILE"
 
